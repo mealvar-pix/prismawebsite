@@ -1,5 +1,9 @@
 # PRISMA Inteligente · CHANGELOG
 
+## v2.8 — Correo empresarial (2026-12-01)
+
+- Aviso de privacidad AP-1.3: el correo para asuntos de privacidad pasa de mjalvar@gmail.com a melissa@prismainteligente.com. El formulario registra AP-1.3.
+
 ## v2.7.1 — Experiencia (2026-12-01)
 
 - República Dominicana: se retira la nota «uno de los socios trabajó en el sector bananero dominicano como gerente financiero».
