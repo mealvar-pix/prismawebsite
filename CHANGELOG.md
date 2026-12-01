@@ -1,5 +1,9 @@
 # PRISMA Inteligente · CHANGELOG
 
+## v2.7.1 — Experiencia (2026-12-01)
+
+- República Dominicana: se retira la nota «uno de los socios trabajó en el sector bananero dominicano como gerente financiero».
+
 ## v2.7 — Francisco Barboza Cardenas deja de aparecer en el sitio (2026-12-01, pendiente de aprobación)
 
 - «Socios»: se retira su perfil y su foto (`assets/francisco.*.webp`). Queda solo el perfil de Meliza, con un título nuevo en lugar de «Dos trayectorias complementarias».
