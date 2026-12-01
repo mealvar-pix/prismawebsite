@@ -1,5 +1,12 @@
 # PRISMA Inteligente · CHANGELOG
 
+## v2.7 — Francisco Barboza Cardenas deja de aparecer en el sitio (2026-12-01, pendiente de aprobación)
+
+- «Socios»: se retira su perfil y su foto (`assets/francisco.*.webp`). Queda solo el perfil de Meliza, con un título nuevo en lugar de «Dos trayectorias complementarias».
+- Contacto: se retira su tarjeta de WhatsApp. El botón flotante de WhatsApp pasa al número de Meliza (+506 8421 5705).
+- Datos estructurados: se retira de `founder`.
+- Aviso de privacidad AP-1.2: Meliza Alvarado Ugalde vuelve a ser la responsable, con el correo mjalvar@gmail.com. El formulario registra AP-1.2.
+
 ## v2.6 — Actualización comercial (2026-11-26, pendiente de aprobación; depende del PR #8)
 
 - «Nuestras soluciones»: tres servicios nuevos (Automatización de procesos administrativos; Planificación financiera y solicitudes de crédito, con aclaración de que PRISMA no es intermediario financiero ni garantiza la aprobación; Auditorías agronómicas de campo), con íconos propios y el mismo estilo. Los cuatro existentes se conservan.
