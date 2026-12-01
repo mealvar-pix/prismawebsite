@@ -1,5 +1,10 @@
 # PRISMA Inteligente · CHANGELOG
 
+## v2.9 — Nombre «Melissa» (2026-12-01)
+
+- «Meliza Alvarado» pasa a «Melissa Alvarado» en Socios, Contacto, datos estructurados, nota de WhatsApp del formulario y aviso de privacidad (responsable).
+- Aviso AP-1.3: fecha corregida a diciembre de 2026.
+
 ## v2.8 — Correo empresarial (2026-12-01)
 
 - Aviso de privacidad AP-1.3: el correo para asuntos de privacidad pasa de mjalvar@gmail.com a melissa@prismainteligente.com. El formulario registra AP-1.3.
