@@ -1,5 +1,10 @@
 # PRISMA Inteligente · CHANGELOG
 
+## v2.10 — Nombres en español y correo comercial (2026-12-02)
+
+- «PRISMA Budget Intelligence» pasa a «PRISMA Presupuestos y control» y «PRISMA Cost Intelligence» a «PRISMA Costos y rentabilidad», como en la propuesta comercial: tarjetas de Tecnología, vitrina de capturas (título, pestañas y textos alternativos) y opciones del formulario.
+- Contacto: nueva tarjeta «Correo comercial» con comercial@prismainteligente.com (enlace mailto). Datos estructurados: se agrega `email`.
+
 ## v2.9 — Nombre «Melissa» (2026-12-01)
 
 - «Meliza Alvarado» pasa a «Melissa Alvarado» en Socios, Contacto, datos estructurados, nota de WhatsApp del formulario y aviso de privacidad (responsable).
