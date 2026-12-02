@@ -9,7 +9,6 @@ No requiere build ni dependencias. Se abre con doble clic o se publica tal cual 
 - `netlify.toml`: cabeceras de seguridad.
 
 ## Pendientes
-- Correo comercial: aún no existe; la página solo muestra WhatsApp.
 - Dominio: canonical y Open Graph apuntan a https://prismainteligente.netlify.app. Cambiar si se usa prismainteligente.com.
 - Fotos de los socios y de fincas: reemplazar por originales en alta resolución.
 
